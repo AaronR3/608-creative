@@ -107,22 +107,9 @@
   .hero-cta:hover .arrow{ transform:translateX(6px); }
 
   /* hero illustration */
-  .illustration{ position:relative; width:100%; aspect-ratio:1/1; max-width:560px; justify-self:end; }
-  .illustration svg{ width:100%; height:100%; }
-
-  /* sand dunes at bottom of hero, full width */
-  .dunes{
-    position:absolute; left:0; right:0; bottom:0; height:34%; z-index:1; pointer-events:none;
+  .illustration {
+ height: 1000px;
   }
-  .dunes svg{ width:100%; height:100%; display:block; }
-
-  section{ padding:10vh 6vw; position:relative; }
-  .section-head{
-    display:flex; justify-content:space-between; align-items:flex-end; gap:40px; flex-wrap:wrap;
-    margin-bottom:56px;
-  }
-  .section-head h2{ font-size:clamp(1.9rem,3.4vw,2.7rem); font-weight:700; max-width:16ch; }
-  .section-head p{ color:var(--ink-soft); max-width:380px; font-size:15px; line-height:1.65; }
 
   /* ---------- SERVICIOS ---------- */
   .services-full{ background:var(--cream-2); }
@@ -143,7 +130,7 @@
     background:linear-gradient(160deg, var(--maroon) 0%, var(--maroon-dark) 60%);
   }
   .about-visual .ring{
-    position:absolute; width:130%; aspect-ratio:1; border:26px solid rgba(247,239,220,0.14);
+    position:absolute; width:130%; aspect-ratio:1; border:26px solid rgba(211, 171, 77, 0.14);
     border-radius:50%; top:-20%; left:-15%;
   }
   .about-visual .quote{
