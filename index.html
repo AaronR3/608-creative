@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>608 Creative — Creamos marcas. Diseñamos experiencias.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">
+    <div class="logo-mark">
+      <svg viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="30" cy="20" r="15" fill="none" stroke="#9C2B24" stroke-width="4.5"/>
+        <circle cx="30" cy="20" r="7" fill="#EAB868"/>
+      </svg>
+    </div>
+    <div class="logo-text">
+      <div class="n1">608</div>
+      <div class="n2">CREATIVE</div>
+    </div>
+  </div>
+  <div class="nav-links">
+    <a href="#servicios">Servicios</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#proceso">Proceso</a>
+    <a href="#trabajos">Trabajos</a>
+  </div>
+  <div class="nav-right">
+    <a href="#contacto" class="nav-cta">Hagamos crecer tu marca</a>
+    <button class="burger" id="burgerBtn" aria-label="Abrir menú" aria-expanded="false" onclick="toggleMenu()">
+      <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="#9C2B24" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="#9C2B24" stroke-width="2"><line x1="5" y1="5" x2="19" y2="19"/><line x1="5" y1="19" x2="19" y2="5"/></svg>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-menu-close" aria-label="Cerrar menú" onclick="toggleMenu()">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#9C2B24" stroke-width="2"><line x1="5" y1="5" x2="19" y2="19"/><line x1="5" y1="19" x2="19" y2="5"/></svg>
+  </button>
+  <a href="#servicios" onclick="toggleMenu()">Servicios</a>
+  <a href="#nosotros" onclick="toggleMenu()">Nosotros</a>
+  <a href="#proceso" onclick="toggleMenu()">Proceso</a>
+  <a href="#trabajos" onclick="toggleMenu()">Trabajos</a>
+  <a href="#contacto" class="m-cta" onclick="toggleMenu()">Hagamos crecer tu marca</a>
+</div>
+
+<section class="hero">
+  <div class="hero-grid">
+    <div>
+      <h1>Creamos marcas.<br>Diseñamos<br>experiencias.<br><span class="dark">Impulsamos<br>tu crecimiento.</span></h1>
+      <p>En 608 Creative combinamos diseño, estrategia y tecnología para construir marcas sólidas, páginas web que convierten y campañas que generan resultados.</p>
+
+      <div class="hero-services">
+        <div class="hs-item">
+          <div class="hs-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="1"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="7" y1="13" x2="13" y2="13"/><line x1="7" y1="16" x2="11" y2="16"/></svg>
+          </div>
+          <div class="hs-label">DISEÑO WEB</div>
+        </div>
+        <div class="hs-item">
+          <div class="hs-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="7" r="2.4"/><circle cx="5" cy="18" r="2.4"/><circle cx="19" cy="18" r="2.4"/><line x1="12" y1="9.4" x2="6.3" y2="16"/><line x1="12" y1="9.4" x2="17.7" y2="16"/></svg>
+          </div>
+          <div class="hs-label">BRANDING</div>
+        </div>
+        <div class="hs-item">
+          <div class="hs-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><line x1="4" y1="20" x2="4" y2="12"/><line x1="10" y1="20" x2="10" y2="8"/><line x1="16" y1="20" x2="16" y2="4"/></svg>
+          </div>
+          <div class="hs-label">MARKETING DIGITAL</div>
+        </div>
+        <div class="hs-item">
+          <div class="hs-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 10v4h4l5 4V6L7 10H3z"/><path d="M16 8.5a5 5 0 0 1 0 7"/></svg>
+          </div>
+          <div class="hs-label">PUBLICIDAD ONLINE</div>
+        </div>
+        <div class="hs-item">
+          <div class="hs-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polyline points="3,17 9,11 13,15 21,6"/><polyline points="15,6 21,6 21,12"/></svg>
+          </div>
+          <div class="hs-label">ESTRATEGIA Y CRECIMIENTO</div>
+        </div>
+      </div>
+
+      <a href="#contacto" class="hero-cta"><span class="bar"></span> HAGAMOS CRECER TU MARCA <span class="arrow">→</span></a>
+    </div>
+
+    <div class="illustration">
+      <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="330" cy="250" r="170" fill="none" stroke="#9C2B24" stroke-width="46"/>
+        <circle cx="330" cy="290" r="82" fill="#EAB868"/>
+        <clipPath id="ringclip"><circle cx="330" cy="250" r="147"/></clipPath>
+        <g clip-path="url(#ringclip)">
+          <path d="M120 430 Q 250 330 330 400 Q 410 330 540 400 L540 480 L120 480 Z" fill="#9C2B24"/>
+          <rect x="255" y="330" width="14" height="60" fill="#9C2B24"/>
+          <polygon points="262,300 250,330 274,330" fill="#9C2B24"/>
+          <rect x="230" y="345" width="10" height="45" fill="#9C2B24"/>
+          <polygon points="235,325 227,345 243,345" fill="#9C2B24"/>
+          <rect x="300" y="350" width="90" height="45" fill="#9C2B24"/>
+          <rect x="320" y="310" width="26" height="40" fill="#9C2B24"/>
+          <rect x="316" y="295" width="34" height="18" fill="#9C2B24"/>
+          <rect x="325" y="285" width="16" height="14" fill="#9C2B24"/>
+          <rect x="360" y="325" width="20" height="70" fill="#9C2B24"/>
+          <rect x="356" y="315" width="28" height="12" fill="#9C2B24"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <div class="dunes">
+    <svg viewBox="0 0 1000 200" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,120 Q250,60 500,110 T1000,90 L1000,200 L0,200 Z" fill="#E4CBA0"/>
+      <path d="M0,150 Q300,100 550,150 T1000,130 L1000,200 L0,200 Z" fill="#D9B98B"/>
+      <path d="M0,180 Q350,150 600,180 T1000,165 L1000,200 L0,200 Z" fill="#C9A06B"/>
+    </svg>
+  </div>
+</section>
+
+<section id="servicios" class="services-full">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">Lo que hacemos</div>
+      <h2>Cinco disciplinas, un mismo objetivo</h2>
+    </div>
+    <p>Cada servicio se apoya en el anterior: una marca fuerte necesita una web que la represente, y una web necesita quien la lleve a más gente.</p>
+  </div>
+  <div class="services-grid">
+    <div class="svc-card">
+      <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="1"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="7" y1="13" x2="13" y2="13"/><line x1="7" y1="16" x2="11" y2="16"/></svg></div>
+      <h3>Diseño web</h3>
+      <p>Sitios rápidos, claros y pensados para convertir visitas en clientes, no solo para verse bien.</p>
+    </div>
+    <div class="svc-card">
+      <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="7" r="2.4"/><circle cx="5" cy="18" r="2.4"/><circle cx="19" cy="18" r="2.4"/><line x1="12" y1="9.4" x2="6.3" y2="16"/><line x1="12" y1="9.4" x2="17.7" y2="16"/></svg></div>
+      <h3>Branding</h3>
+      <p>Identidad visual y de voz coherente, para que tu marca se reconozca en cualquier sitio donde aparezca.</p>
+    </div>
+    <div class="svc-card">
+      <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><line x1="4" y1="20" x2="4" y2="12"/><line x1="10" y1="20" x2="10" y2="8"/><line x1="16" y1="20" x2="16" y2="4"/></svg></div>
+      <h3>Marketing digital</h3>
+      <p>Estrategia de contenido y posicionamiento para que te encuentren cuando te buscan.</p>
+    </div>
+    <div class="svc-card">
+      <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 10v4h4l5 4V6L7 10H3z"/><path d="M16 8.5a5 5 0 0 1 0 7"/></svg></div>
+      <h3>Publicidad online</h3>
+      <p>Campañas en buscadores y redes sociales medidas al detalle, sin gastar de más para adivinar.</p>
+    </div>
+    <div class="svc-card">
+      <div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polyline points="3,17 9,11 13,15 21,6"/><polyline points="15,6 21,6 21,12"/></svg></div>
+      <h3>Estrategia y crecimiento</h3>
+      <p>Un plan claro con objetivos y métricas, para saber siempre si lo que hacemos está funcionando.</p>
+    </div>
+  </div>
+</section>
+
+<section id="nosotros">
+  <div class="about">
+    <div class="about-visual">
+      <div class="ring"></div>
+      <div class="quote">"Dos personas, un mismo criterio: que cada proyecto se vea y funcione mejor de lo que el cliente imaginaba."</div>
+    </div>
+    <div class="about-text">
+      <div class="eyebrow">Quiénes somos</div>
+      <h2 style="font-size:clamp(1.9rem,3vw,2.5rem); font-weight:700; margin-bottom:22px;">Un estudio pequeño, con criterio grande</h2>
+      <p>608 Creative nace en Granada como un proyecto de dos: diseño y estrategia trabajando codo con codo en cada marca que pasa por nuestras manos.</p>
+      <p>Empezamos por lo que mejor sabemos hacer — páginas web y marcas con identidad propia — y crecemos hacia el marketing digital para acompañar a nuestros clientes en todo el camino, no solo en el primer paso.</p>
+      <div class="about-stats">
+        <div class="st"><b>2</b><span>Fundadores implicados</span></div>
+        <div class="st"><b>5</b><span>Disciplinas cubiertas</span></div>
+        <div class="st"><b>100%</b><span>Proyectos a medida</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="proceso" style="background:var(--cream-2);">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">Cómo trabajamos</div>
+      <h2>Un proceso claro, de principio a fin</h2>
+    </div>
+    <p>Sabrás en todo momento en qué fase está tu proyecto y qué viene después.</p>
+  </div>
+  <div class="process-list">
+    <div class="p-row">
+      <div class="pn">01</div>
+      <h4>Descubrimiento</h4>
+      <p>Escuchamos tu negocio, tu marca actual y qué quieres conseguir antes de proponer nada.</p>
+    </div>
+    <div class="p-row">
+      <div class="pn">02</div>
+      <h4>Estrategia y diseño</h4>
+      <p>Definimos identidad, mensaje y estructura: el mapa que seguirá todo el proyecto.</p>
+    </div>
+    <div class="p-row">
+      <div class="pn">03</div>
+      <h4>Desarrollo</h4>
+      <p>Construimos la web o la pieza de marca, con revisiones contigo en cada etapa clave.</p>
+    </div>
+    <div class="p-row">
+      <div class="pn">04</div>
+      <h4>Lanzamiento y crecimiento</h4>
+      <p>Publicamos y, si lo necesitas, seguimos con marketing digital para que el crecimiento no se pare.</p>
+    </div>
+  </div>
+</section>
+
+<section id="trabajos">
+  <div class="section-head">
+    <div>
+      <div class="eyebrow">Trabajos</div>
+      <h2>Marcas con las que hemos trabajado</h2>
+    </div>
+    <p>Una muestra de proyectos recientes — cada uno con un reto distinto detrás.</p>
+  </div>
+  <div class="work-grid">
+    <div class="work-card">
+      <div class="work-thumb" style="background:linear-gradient(150deg,#9C2B24,#7A1F1A);"></div>
+      <div class="work-info"><div class="tag">Diseño web</div><h4>Panadería San Juan</h4></div>
+    </div>
+    <div class="work-card">
+      <div class="work-thumb" style="background:linear-gradient(150deg,#EAB868,#C9A06B);"></div>
+      <div class="work-info"><div class="tag">Branding</div><h4>Estudio Alhambra Yoga</h4></div>
+    </div>
+    <div class="work-card">
+      <div class="work-thumb" style="background:linear-gradient(150deg,#5B534A,#211C18);"></div>
+      <div class="work-info"><div class="tag">Marketing digital</div><h4>Bodega Los Cármenes</h4></div>
+    </div>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="cta-final">
+    <div class="eyebrow" style="color:var(--gold);">Hablemos</div>
+    <h2>¿Listos para hacer crecer tu marca?</h2>
+    <p>Cuéntanos tu proyecto y te decimos, sin compromiso, por dónde empezaríamos.</p>
+    <a href="mailto:hola@608creative.com" class="btn">Escríbenos →</a>
+  </div>
+</section>
+
+<footer>
+  <div class="f-logo">608 CREATIVE</div>
+  <div class="f-links">
+    <a href="#servicios">Servicios</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#trabajos">Trabajos</a>
+  </div>
+  <div>hola@608creative.com · Granada, España</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
