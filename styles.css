@@ -23,7 +23,10 @@
   .maroon{ color:var(--maroon); }
   .eyebrow{
     font-size:12.5px; font-weight:600; letter-spacing:0.14em; text-transform:uppercase;
-    color:var(--maroon); margin-bottom:14px;
+    color:var(--maroon); margin-bottom:14px; text-align: center;margin-top: 40px;
+  }
+  .titulos{
+    text-align: center;
   }
 
   /* ---------- NAV ---------- */
@@ -143,15 +146,15 @@
   .about-stats .st span{ font-size:12.5px; color:var(--ink-soft); text-transform:uppercase; letter-spacing:0.04em;}
 
   /* ---------- PROCESO ---------- */
-  .process-list{ display:flex; flex-direction:column; }
+  .process-list{ display:flex; flex-direction:column; margin-left: 20px; }
   .p-row{
     display:grid; grid-template-columns:80px 1fr 1.4fr; gap:30px; padding:30px 0;
-    border-top:1px solid var(--line); align-items:center;
+    border-top:1px solid var(--line); align-items:center; margin-left: 20px;
   }
-  .process-list .p-row:last-child{ border-bottom:1px solid var(--line); }
-  .p-row .pn{ font-family:'Lora',serif; font-size:26px; color:var(--maroon); font-weight:700; }
-  .p-row h4{ font-size:18px; font-weight:600; }
-  .p-row p{ color:var(--ink-soft); font-size:14.5px; line-height:1.6; margin:0; }
+  .process-list .p-row:last-child{ border-bottom:1px solid var(--line);margin-left: 20px; }
+  .p-row .pn{ font-family:'Lora',serif; font-size:26px; color:var(--maroon); font-weight:700; margin-left: 20px;}
+  .p-row h4{ font-size:18px; font-weight:600; margin-left: 20px;}
+  .p-row p{ color:var(--ink-soft); font-size:14.5px; line-height:1.6; margin:0; margin-left: 20px;}
 
   /* ---------- TRABAJOS ---------- */
   .work-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
@@ -185,7 +188,6 @@
 
   /* ---------- RESPONSIVE ---------- */
 
-  /* Tablet y por debajo: apilar hero, ocultar nav de escritorio, mostrar hamburguesa */
   @media(max-width:960px){
     nav{ padding:22px 6vw; }
     .nav-links{ display:none; }
