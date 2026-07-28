@@ -3,7 +3,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" type="image/png" href="favicon.png">
 <title>608 Creative — Creamos marcas. Diseñamos experiencias.</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -31,7 +30,7 @@
     <a href="#trabajos">Trabajos</a>
   </div>
   <div class="nav-right">
-    <a href="#contacto" class="nav-cta">Hagamos crecer tu negocio</a>
+    <a href="#contacto" class="nav-cta">Hagamos crecer tu marca</a>
     <button class="burger" id="burgerBtn" aria-label="Abrir menú" aria-expanded="false" onclick="toggleMenu()">
       <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="#9C2B24" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
       <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="#9C2B24" stroke-width="2"><line x1="5" y1="5" x2="19" y2="19"/><line x1="5" y1="19" x2="19" y2="5"/></svg>
@@ -93,16 +92,25 @@
     </div>
 
     <div class="illustration">
-<img src="imageninicio.png" alt=" imageninicio">
+      <img src="assets/alhambra-sunset.png" alt="Ilustración de la Alhambra al atardecer, silueta roja sobre dunas de arena" loading="eager">
     </div>
+  </div>
 
+  <div class="dunes">
+    <svg viewBox="0 0 1000 200" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,120 Q250,60 500,110 T1000,90 L1000,200 L0,200 Z" fill="#E4CBA0"/>
+      <path d="M0,150 Q300,100 550,150 T1000,130 L1000,200 L0,200 Z" fill="#D9B98B"/>
+      <path d="M0,180 Q350,150 600,180 T1000,165 L1000,200 L0,200 Z" fill="#C9A06B"/>
+    </svg>
+  </div>
 </section>
 
 <section id="servicios" class="services-full">
   <div class="section-head">
     <div>
       <div class="eyebrow">Lo que hacemos</div>
-      <div class="titulos"> <h2>Cinco disciplinas, un mismo objetivo</h2>
+      <h2>Cinco disciplinas, un mismo objetivo</h2>
+    </div>
     <p>Cada servicio se apoya en el anterior: una marca fuerte necesita una web que la represente, y una web necesita quien la lleve a más gente.</p>
   </div>
   <div class="services-grid">
@@ -144,7 +152,7 @@
       <div class="eyebrow">Quiénes somos</div>
       <h2 style="font-size:clamp(1.9rem,3vw,2.5rem); font-weight:700; margin-bottom:22px;">Un estudio pequeño, con criterio grande</h2>
       <p>608 Creative nace en Granada como un proyecto de dos: diseño y estrategia trabajando codo con codo en cada marca que pasa por nuestras manos.</p>
-      <p>Empezamos por lo que mejor sabemos hacer páginas web y marcas con identidad propia y crecemos hacia el marketing digital para acompañar a nuestros clientes en todo el camino, no solo en el primer paso.</p>
+      <p>Empezamos por lo que mejor sabemos hacer — páginas web y marcas con identidad propia — y crecemos hacia el marketing digital para acompañar a nuestros clientes en todo el camino, no solo en el primer paso.</p>
       <div class="about-stats">
         <div class="st"><b>2</b><span>Fundadores implicados</span></div>
         <div class="st"><b>5</b><span>Disciplinas cubiertas</span></div>
@@ -158,7 +166,8 @@
   <div class="section-head">
     <div>
       <div class="eyebrow">Cómo trabajamos</div>
-     <div class="titulos">  <h2>Un proceso claro, de principio a fin</h2>
+      <h2>Un proceso claro, de principio a fin</h2>
+    </div>
     <p>Sabrás en todo momento en qué fase está tu proyecto y qué viene después.</p>
   </div>
   <div class="process-list">
@@ -189,7 +198,8 @@
   <div class="section-head">
     <div>
       <div class="eyebrow">Trabajos</div>
-     <div class="titulos"><h2>Marcas con las que hemos trabajado</h2>
+      <h2>Marcas con las que hemos trabajado</h2>
+    </div>
     <p>Una muestra de proyectos recientes — cada uno con un reto distinto detrás.</p>
   </div>
   <div class="work-grid">
@@ -213,9 +223,44 @@
     <div class="eyebrow" style="color:var(--gold);">Hablemos</div>
     <h2>¿Listos para hacer crecer tu marca?</h2>
     <p>Cuéntanos tu proyecto y te decimos, sin compromiso, por dónde empezaríamos.</p>
-    <a href="mailto:hola@608creative.com" class="btn">Escríbenos →</a>
+    <button class="btn" onclick="openContactModal()">Escríbenos →</button>
   </div>
 </section>
+
+<!-- Modal de contacto -->
+<div class="modal-overlay" id="contactModal">
+  <div class="modal-box">
+    <button class="modal-close" aria-label="Cerrar" onclick="closeContactModal()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#9C2B24" stroke-width="2"><line x1="5" y1="5" x2="19" y2="19"/><line x1="5" y1="19" x2="19" y2="5"/></svg>
+    </button>
+    <div id="formView">
+      <div class="eyebrow" style="text-align:left; margin-top:0;">Hablemos</div>
+      <h3 class="modal-title">Cuéntanos tu proyecto</h3>
+      <form id="contactForm">
+        <label>
+          Nombre
+          <input type="text" name="name" id="cf-name" required placeholder="Tu nombre">
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" id="cf-email" required placeholder="tu@email.com">
+        </label>
+        <label>
+          Mensaje
+          <textarea name="message" id="cf-message" required placeholder="Cuéntanos qué necesitas..." rows="5"></textarea>
+        </label>
+        <button type="submit" class="modal-submit" id="submitBtn">Enviar mensaje →</button>
+        <p id="formError" class="form-error"></p>
+      </form>
+    </div>
+    <div id="successView" class="success-view">
+      <div class="success-icon">✓</div>
+      <h3 class="modal-title">¡Mensaje enviado!</h3>
+      <p>Gracias por escribirnos. Te responderemos en cuanto lo leamos.</p>
+      <button class="modal-submit" onclick="closeContactModal()">Cerrar</button>
+    </div>
+  </div>
+</div>
 
 <footer>
   <div class="f-logo">608 CREATIVE</div>
